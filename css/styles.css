@@ -48,3 +48,33 @@ ul {
     font-size: 24px;
     color: #F9FAF8;
 }
+
+.header-display {
+    display: flex;
+    padding: 150px 0 150px 0;
+}
+
+.header-title {
+    font-size: 48px;
+    color: #F9FAF8;
+    font-weight: 900;
+}
+
+.header-text {
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.header-button {
+    background-color: #3882F6;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 25px;
+    color: #F9FAF8;
+    font-weight: 700;
+}
+
+.header-img {
+    width: 500px;
+    height: 300px;
+}
