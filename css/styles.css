@@ -21,7 +21,9 @@ ul {
     padding: 0;
 }
 
+
 /* Class selectors */
+/* Header */
 .header {
     background-color: #1F2937;
     display: flex;
@@ -87,4 +89,41 @@ ul {
 
 .header-button {
     margin-top: 8px;
+}
+
+/* Information */
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 0 150px 0;
+}
+
+.info-header {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.info-objects {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 48px;
+    gap: 24px;
+}
+
+.info-item {
+    width: 200px;
+    height: 200px;
+    text-align: center;
+}
+
+.info-img {
+    width: 180px;
+    height: 170px;
+    border-radius: 8px;
+}
+
+.info-text {
+    color: darkslategray;
 }
