@@ -152,3 +152,30 @@ ul {
 .quote-person {
     font-size: 20px;
 }
+
+/* Call-to-action */
+.call-to-action {
+    background-color: #3882F6;
+    display: flex;
+    justify-content: space-between;
+    margin: 100px 200px;
+    padding: 48px 125px;
+    border-radius: 10px;
+}
+
+.cta-nav {
+    display: flex;
+}
+
+.cta-info {
+    color: #F9FAF8;
+}
+
+.cta-button {
+    background-color: #3882F6;
+    border: 3px solid #F9FAF8;
+    border-radius: 8px;
+    color: #F9FAF8;
+    padding: 5px 25px;
+    font-weight: 700;
+}
