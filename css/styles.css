@@ -26,8 +26,7 @@ ul {
     background-color: #1F2937;
     display: flex;
     flex-direction: column;
-    padding-left: 300px;
-    padding-right: 300px;
+    padding: 0 300px 0 300px;
 }
 
 .header-nav {
@@ -51,7 +50,8 @@ ul {
 
 .header-display {
     display: flex;
-    padding: 150px 0 150px 0;
+    padding: 150px 0 0 0;
+    gap: 32px;
 }
 
 .header-title {
@@ -74,7 +74,17 @@ ul {
     font-weight: 700;
 }
 
+.header-info,
 .header-img {
     width: 500px;
-    height: 300px;
+    height: 500px;
+}
+
+.thor-header {
+    width: 100%;
+    height: auto;
+}
+
+.header-button {
+    margin-top: 8px;
 }
