@@ -137,7 +137,16 @@ ul {
     color: #1F2937;
     display: flex;
     flex-direction: column;
-    padding: 150px 300px 100px 300px;
+    align-items: center;
+    padding: 50px 300px 50px 300px;
+}
+
+.quote-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 825px;
+    height: 350px;
 }
 
 .quote-author {
@@ -152,7 +161,7 @@ ul {
 }
 
 .quote-person {
-    font-size: 20px;
+    font-size: 24px;
 }
 
 /* Call-to-action */
