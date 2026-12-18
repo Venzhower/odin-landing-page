@@ -61,7 +61,7 @@ ul {
 }
 
 .header-info {
-    flex: 1;
+    width: 450px;
 }
 
 .header-title {
